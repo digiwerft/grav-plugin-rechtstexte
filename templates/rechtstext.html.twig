@@ -1,0 +1,22 @@
+{#
+  Seiten-Template des Plugins rechtstexte. Ein Theme ueberschreibt es mit einer eigenen templates/rechtstext.html.twig.
+
+  Frontmatter der Seite:
+    template: rechtstext          (oder Dateiname rechtstext.<lang>.md)
+    rechtstexte:
+      type: imprint               imprint | privacyPolicy | privacyPolicySocialMedia
+      level: 2                    optional, Ebene der obersten Ueberschrift im Text
+      additions: [...]        optional, eigene Abschnitte (section, position, title, content) — Plugin-README
+      drop_title: true            Standard: Dokumenttitel des Textes weglassen (steht schon als H1 da)
+
+  Die einzige H1 ist der Seitentitel. Ohne Kopie erscheint der Seiteninhalt, ohne beides ein Hinweis.
+#}
+{% extends 'partials/base.html.twig' %}
+
+{% block content %}
+    {% set rt = page.header.rechtstexte ?? {} %}
+    <article class="page page--rechtstext">
+        <h1>{{ page.title }}</h1>
+        {{ rechtstext_render(rt.type ?? '', page.content, null, rt.level ?? 2, page.route, rt.drop_title ?? true, rt.additions ?? []) }}
+    </article>
+{% endblock %}

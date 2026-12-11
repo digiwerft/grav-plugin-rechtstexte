@@ -1,0 +1,16 @@
+enabled: true
+# Projekt-Schluessel (eRecht24 -> Projekteinstellungen -> API-Schluessel). Umgebungsvariable ERECHT24_API_KEY hat Vorrang.
+api_key: ''
+# Entwickler-Schluessel des Plugins (vergibt eRecht24 je Entwickler). Leer = eingebauter Schluessel (Settings::BUILTIN_PLUGIN_KEY).
+# Umgebungsvariable ERECHT24_PLUGIN_KEY hat Vorrang.
+plugin_key: ''
+# Basis der API v2. Fuer Tests auf einen Mock umbiegen (Umgebungs-Config, nicht hier).
+base_url: 'https://api.e-recht24.de/v2'
+# Sprachunabhaengige Route, unter der eRecht24 Aktualisierungen meldet.
+push_route: /rechtstexte/push
+# Hoechstalter einer Kopie in Sekunden, danach wird beim naechsten Seitenaufruf im Hintergrund nachgeladen.
+max_age: 86400
+# Cron-Ausdruck fuer den Job im Grav-Scheduler (wirkt nur, wenn ein Cron `bin/grav scheduler` aufruft).
+scheduler: '0 4 * * *'
+# Sprache, deren Text erscheint, wenn es den Text in der aktiven Sprache nicht gibt (eRecht24 liefert nur de und en).
+fallback_lang: de

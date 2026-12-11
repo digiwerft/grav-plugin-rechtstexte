@@ -1,0 +1,105 @@
+name: Rechtstexte
+slug: rechtstexte
+type: plugin
+version: 0.1.0
+description: Bindet Impressum und Datenschutzerklärung aus der eRecht24-Rechtstexte-API (v2) ein und hält sie per Push, Zeitplan und bei Bedarf aktuell. Kompatibel mit eRecht24, nicht von eRecht24.
+icon: balance-scale
+author:
+  name: DIGIWERFT GmbH
+  email: ivo.schimani@digiwerft.de
+homepage: https://github.com/digiwerft/grav-plugin-rechtstexte
+bugs: https://github.com/digiwerft/grav-plugin-rechtstexte/issues
+license: proprietary
+compatibility:
+  grav: ['2.1', '2.2']
+dependencies:
+  - { name: grav, version: '>=2.1.0' }
+
+form:
+  validation: loose
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_ADMIN.PLUGIN_STATUS
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    keys_section:
+      type: section
+      title: PLUGIN_RECHTSTEXTE.KEYS
+      text: PLUGIN_RECHTSTEXTE.KEYS_HELP
+      underline: true
+
+    api_key:
+      type: password
+      label: PLUGIN_RECHTSTEXTE.API_KEY
+      help: PLUGIN_RECHTSTEXTE.API_KEY_HELP
+      autocomplete: 'off'
+      validate:
+        type: string
+
+    plugin_key:
+      type: password
+      label: PLUGIN_RECHTSTEXTE.PLUGIN_KEY
+      help: PLUGIN_RECHTSTEXTE.PLUGIN_KEY_HELP
+      autocomplete: 'off'
+      validate:
+        type: string
+
+    update_section:
+      type: section
+      title: PLUGIN_RECHTSTEXTE.UPDATES
+      underline: true
+
+    push_route:
+      type: text
+      label: PLUGIN_RECHTSTEXTE.PUSH_ROUTE
+      help: PLUGIN_RECHTSTEXTE.PUSH_ROUTE_HELP
+      default: /rechtstexte/push
+      validate:
+        type: string
+        pattern: '^/[A-Za-z0-9/_-]+$'
+        required: true
+
+    max_age:
+      type: number
+      label: PLUGIN_RECHTSTEXTE.MAX_AGE
+      help: PLUGIN_RECHTSTEXTE.MAX_AGE_HELP
+      default: 86400
+      validate:
+        type: int
+        min: 3600
+
+    scheduler:
+      type: cron
+      label: PLUGIN_RECHTSTEXTE.SCHEDULER
+      help: PLUGIN_RECHTSTEXTE.SCHEDULER_HELP
+      default: '0 4 * * *'
+
+    fallback_lang:
+      type: select
+      label: PLUGIN_RECHTSTEXTE.FALLBACK_LANG
+      help: PLUGIN_RECHTSTEXTE.FALLBACK_LANG_HELP
+      default: de
+      options:
+        de: Deutsch
+        en: English
+
+    expert_section:
+      type: section
+      title: PLUGIN_RECHTSTEXTE.EXPERT
+      underline: true
+
+    base_url:
+      type: text
+      label: PLUGIN_RECHTSTEXTE.BASE_URL
+      help: PLUGIN_RECHTSTEXTE.BASE_URL_HELP
+      default: 'https://api.e-recht24.de/v2'
+      validate:
+        type: string
+        required: true
