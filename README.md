@@ -113,7 +113,7 @@ Ausgabe-Regeln:
 
 Was der eRecht24-Generator nicht kennt, kommt als Ergänzung ins Frontmatter der Seite, je Sprachdatei. Die
 Kopie von eRecht24 bleibt unverändert, eingefügt wird erst bei der Ausgabe. Pushes und Aktualisierungen wirken
-deshalb weiter. Port von `digiwerft/contao-er24-custom-sections`, gleiche Regeln.
+deshalb weiter.
 
 ```yaml
 rechtstexte:
@@ -127,7 +127,8 @@ rechtstexte:
 ```
 
 `section` ist der Pfad der Überschriften unter dem Dokumenttitel, getrennt mit `/`. Nummern („2.“) und
-Groß-/Kleinschreibung zählen nicht. Die Slug-Form aus Contao geht ebenso.
+Groß-/Kleinschreibung zählen nicht. Die Slug-Form geht ebenso:
+`allgemeine-hinweise-und-pflichtinformationen/empfänger-von-personenbezogenen-daten`.
 
 | Änderung durch eRecht24 | Verhalten |
 |---|---|
