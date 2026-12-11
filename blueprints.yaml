@@ -6,7 +6,7 @@ description: Bindet Impressum und Datenschutzerklärung aus der eRecht24-Rechtst
 icon: balance-scale
 author:
   name: DIGIWERFT GmbH
-  email: ivo.schimani@digiwerft.de
+  email: info@digiwerft.de
 homepage: https://github.com/digiwerft/grav-plugin-rechtstexte
 bugs: https://github.com/digiwerft/grav-plugin-rechtstexte/issues
 license: proprietary
