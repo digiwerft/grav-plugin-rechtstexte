@@ -9,7 +9,7 @@ author:
   email: info@digiwerft.de
 homepage: https://github.com/digiwerft/grav-plugin-rechtstexte
 bugs: https://github.com/digiwerft/grav-plugin-rechtstexte/issues
-license: proprietary
+license: MIT
 compatibility:
   grav: ['2.1', '2.2']
 dependencies:

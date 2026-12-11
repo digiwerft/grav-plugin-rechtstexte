@@ -247,6 +247,10 @@ betroffen: Zusammen mit dem echten API-Schlüssel eines Projekts liefert er dess
 
 ## Lizenz und API-Bedingungen
 
-Proprietär, DIGIWERFT GmbH. Für die Nutzung der eRecht24-API gelten deren Bedingungen (siehe `LICENSE` im
-offiziellen SDK `erecht24/rechtstexte-sdk`): Plugin-Schlüssel sicher speichern und mitsenden, keine
-personenbezogenen Daten speichern, kein Tracking.
+MIT, © 2026 DIGIWERFT GmbH, siehe `LICENSE`. Die Lizenz gilt für den Code dieses Plugins, nicht für die
+eRecht24-API und nicht für die abgerufenen Rechtstexte.
+
+Für die Nutzung der API gelten die Nutzungsbedingungen von eRecht24 für Plug-in-Entwickler (liegen dem offiziellen
+SDK `erecht24/rechtstexte-sdk` als `LICENSE` bei): Plugin-Schlüssel sicher speichern und mitsenden, keine
+personenbezogenen Daten speichern, kein Tracking. Wer das Plugin unter eigenem Namen weiterverteilt, braucht einen
+eigenen Plugin-Schlüssel von eRecht24 und trägt ihn in `Settings::BUILTIN_PLUGIN_KEY` ein.
